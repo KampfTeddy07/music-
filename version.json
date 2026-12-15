@@ -1,0 +1,6 @@
+{
+  "apk": 12,
+  "sha": "8ad5b85",
+  "date": "2026-12-15",
+  "notes": "Music+: Wiedergabe repariert – Player-Verbindung bekam keine Befehle (onConnect → onConnectAsync)"
+}
